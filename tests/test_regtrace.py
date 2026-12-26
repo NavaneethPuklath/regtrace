@@ -129,12 +129,12 @@ class Transfers(Folder):
         self.claims(decided=dict(determined="2026-08-17"), late=dict(determined="2026-08-18"),
                     credited=dict(credit_date="2026-08-17", credit_amount="500"),
                     late_credit=dict(credit_date="2026-08-18", credit_amount="500"),
-                    new=dict(new_account=1, determined="2026-08-31"),
+                    new=dict(new_account=1, determined="2026-08-31"), new_late=dict(new_account=1, determined="2026-09-01"),
                     short=dict(credit_date="2026-08-10", credit_amount="450"),
                     withheld=dict(credit_date="2026-08-10", credit_amount="450", unauthorized=1),
                     too_much=dict(credit_date="2026-08-10", credit_amount="449.99", unauthorized=1))
         self.assertEqual(self.results("EFT-01"), {
-            "decided": "PASS", "late": "EXCEPTION", "credited": "PASS", "late_credit": "EXCEPTION", "new": "PASS",
+            "decided": "PASS", "late": "EXCEPTION", "credited": "PASS", "late_credit": "EXCEPTION", "new": "PASS", "new_late": "EXCEPTION",
             "short": "EXCEPTION", "withheld": "PASS", "too_much": "EXCEPTION"})
 
     def test_extended_period(self):  # 45 days from Aug 3 is Sep 17, 90 is Nov 1
