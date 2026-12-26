@@ -7,6 +7,7 @@ import shutil
 import tempfile
 import unittest
 from datetime import date
+from math import comb
 from pathlib import Path
 
 from openpyxl import load_workbook
@@ -68,6 +69,11 @@ class Sampling(unittest.TestCase):
     def test_chance_of_missing(self):
         self.assertAlmostEqual(sampling.chance_of_missing(10, 1, 4), 0.6)
         self.assertEqual(sampling.chance_of_missing(10, 7, 4), 0)
+        for population in (1, 7, 40):  # matches the exact formula everywhere
+            for k in range(population + 1):
+                for n in range(population + 1):
+                    exact = comb(population - k, n) / comb(population, n)
+                    self.assertAlmostEqual(sampling.chance_of_missing(population, k, n), exact, places=12)
 
     def test_upper_bound(self):
         self.assertEqual(sampling.upper_bound(20, 20, 2), 2)  # everything tested, nothing uncertain

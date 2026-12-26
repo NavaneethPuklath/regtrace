@@ -1,11 +1,13 @@
 """Attribute sampling with exact hypergeometric math, so small populations are handled correctly."""
 import random
-from math import ceil, comb
+from math import ceil, comb, prod
 
 
 def chance_of_missing(population, exceptions, n):
     """Probability that a random sample of n contains none of the exceptions."""
-    return comb(population - exceptions, n) / comb(population, n)
+    # Same value as comb(population - exceptions, n) / comb(population, n), without huge integers.
+    few, many = sorted((exceptions, n))
+    return prod((population - many - i) / (population - i) for i in range(few)) if few + many <= population else 0.0
 
 
 def sample_size(population, confidence=0.95, tolerable=0.05):
