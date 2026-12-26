@@ -1,0 +1,32 @@
+Test,Title,Item,Due,Actual,What is wrong
+CTR-01,"Cash over $10,000 has a CTR",M20648 2026-09-23 out,2026-10-08,,No CTR for $11274.00 cash out across 2 transaction(s)
+CTR-01,"Cash over $10,000 has a CTR",M47659 2026-09-14 in,2026-09-29,,No CTR for $11477.00 cash in across 2 transaction(s)
+CTR-01,"Cash over $10,000 has a CTR",M57949 2026-08-26 out,2026-09-10,,No CTR for $10067.01 cash out across 1 transaction(s)
+CTR-01,"Cash over $10,000 has a CTR",M98237 2026-09-11 out,2026-09-26,,No CTR for $15456.01 cash out across 1 transaction(s)
+CTR-02,CTRs filed within 15 days,CTR0004,2026-07-31,2026-08-10,Filed 25 days after the transaction
+CTR-02,CTRs filed within 15 days,CTR0005,2026-09-23,2026-10-03,Filed 25 days after the transaction
+CTR-02,CTRs filed within 15 days,CTR0006,2026-09-25,2026-10-05,Filed 25 days after the transaction
+SAR-01,SARs filed within 30 or 60 days,SAR0000,2026-08-11,2026-08-29,"Filed late, suspect known at detection"
+SAR-01,SARs filed within 30 or 60 days,SAR0001,2026-09-11,2026-09-18,"Filed late, no suspect at detection"
+SAR-01,SARs filed within 30 or 60 days,SAR0002,2026-08-19,2026-08-26,"Filed late, suspect known at detection"
+EFT-01,Claims decided or credited in the first period,EFT0000,2026-07-29,2026-07-31,Provisional credit was late
+EFT-01,Claims decided or credited in the first period,EFT0001,2026-08-17,2026-08-24,Provisional credit was late
+EFT-01,Claims decided or credited in the first period,EFT0002,2026-10-06,2026-10-14,Provisional credit was late
+EFT-01,Claims decided or credited in the first period,EFT0003,2026-10-09,2026-09-30,Provisional credit of $264.78 is below the required $324.78
+EFT-01,Claims decided or credited in the first period,EFT0004,2026-08-20,2026-08-17,Provisional credit of $1780.27 is below the required $1840.27
+EFT-02,Extended investigations finished on time,EFT0005,2026-09-14,2026-09-21,Investigation finished late
+EFT-02,Extended investigations finished on time,EFT0006,2026-09-19,2026-09-27,Investigation finished late
+EFT-02,Extended investigations finished on time,EFT0007,2026-11-08,2026-11-12,Investigation finished late
+EFT-03,Results reported within 3 business days,EFT0008,2026-10-07,2026-10-15,Result reported late
+EFT-03,Results reported within 3 business days,EFT0009,2026-09-02,2026-09-04,Result reported late
+EFT-03,Results reported within 3 business days,EFT0010,2026-11-04,2026-11-12,Result reported late
+EFT-03,Results reported within 3 business days,EFT0011,2026-07-27,2026-08-03,Result reported late
+EFT-03,Results reported within 3 business days,EFT0012,2026-07-16,2026-07-20,Result reported late
+EFT-03,Results reported within 3 business days,EFT0013,2026-08-11,2026-08-13,Result reported late
+EFT-04,Errors corrected within 1 business day,EFT0014,2026-09-04,2026-09-09,Error corrected late
+EFT-04,Errors corrected within 1 business day,EFT0015,2026-09-21,2026-09-25,Error corrected late
+EFT-04,Errors corrected within 1 business day,EFT0016,2026-09-14,2026-09-18,Error corrected late
+EFT-04,Errors corrected within 1 business day,EFT0017,2026-08-10,2026-08-11,Error corrected late
+CYB-01,Cyber incidents reported to NCUA within 72 hours,INC000,2026-09-10 17:40:00,2026-09-11 18:32:00,NCUA notified late
+DOC-01,Security program has every required element,748.0(c),,,No section covers: Dispose of consumer information properly
+DOC-02,Identity theft program has every required element,717.90(e)(4),,3 words,Section has almost no text: Service provider oversight

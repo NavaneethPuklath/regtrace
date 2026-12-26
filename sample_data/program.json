@@ -1,0 +1,131 @@
+{
+  "processes": {
+    "P1": "Cash transaction reporting",
+    "P2": "Suspicious activity reporting",
+    "P3": "Electronic transfer disputes",
+    "P4": "Cyber incident response",
+    "P5": "Security governance"
+  },
+  "risks": {
+    "R1": "Large cash activity is not reported",
+    "R2": "Suspicious activity is reported late",
+    "R3": "Members lose access to disputed funds",
+    "R4": "Regulators learn of incidents late",
+    "R5": "The security program misses a required area",
+    "R6": "Identity theft is not detected",
+    "R7": "Branch staff are harmed in a robbery"
+  },
+  "controls": {
+    "C01": {
+      "name": "Daily cash aggregation report",
+      "process": "P1",
+      "risks": [
+        "R1"
+      ],
+      "requirements": [
+        "CTR-REPORT",
+        "CTR-TIME"
+      ],
+      "owner": "BSA Operations",
+      "nist_csf": "GV.OC-03"
+    },
+    "C02": {
+      "name": "Branch manager review of large cash",
+      "process": "P1",
+      "risks": [
+        "R1"
+      ],
+      "requirements": [
+        "CTR-REPORT",
+        "CTR-TIME"
+      ],
+      "owner": "Branch Operations",
+      "nist_csf": "GV.OC-03"
+    },
+    "C03": {
+      "name": "SAR deadline tracker",
+      "process": "P2",
+      "risks": [
+        "R2"
+      ],
+      "requirements": [
+        "SAR-TIME"
+      ],
+      "owner": "BSA Operations",
+      "nist_csf": "GV.OC-03"
+    },
+    "C04": {
+      "name": "Dispute queue with provisional credit alerts",
+      "process": "P3",
+      "risks": [
+        "R3"
+      ],
+      "requirements": [
+        "EFT-FIRST",
+        "EFT-FINAL"
+      ],
+      "owner": "Fraud Operations",
+      "nist_csf": "GV.OC-03"
+    },
+    "C05": {
+      "name": "Dispute closing checklist",
+      "process": "P3",
+      "risks": [
+        "R3"
+      ],
+      "requirements": [
+        "EFT-REPORT",
+        "EFT-CORRECT"
+      ],
+      "owner": "Fraud Operations",
+      "nist_csf": "GV.OC-03"
+    },
+    "C06": {
+      "name": "NCUA notice step in the incident plan",
+      "process": "P4",
+      "risks": [
+        "R4"
+      ],
+      "requirements": [
+        "CYBER-72H"
+      ],
+      "owner": "Security Operations",
+      "nist_csf": "RS.CO-02"
+    },
+    "C07": {
+      "name": "Yearly security program review",
+      "process": "P5",
+      "risks": [
+        "R5"
+      ],
+      "requirements": [
+        "SEC-PROGRAM",
+        "BOARD-REPORT"
+      ],
+      "owner": "Security Governance",
+      "nist_csf": "GV.PO-02"
+    },
+    "C08": {
+      "name": "Identity theft program review",
+      "process": "P5",
+      "risks": [
+        "R6"
+      ],
+      "requirements": [
+        "ID-THEFT"
+      ],
+      "owner": "Security Governance",
+      "nist_csf": "GV.PO-02"
+    },
+    "C09": {
+      "name": "Monthly policy formatting check",
+      "process": "P5",
+      "risks": [
+        "R5"
+      ],
+      "requirements": [],
+      "owner": "Security Governance",
+      "nist_csf": "GV.PO-02"
+    }
+  }
+}

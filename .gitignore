@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# never commit real member data or workpapers
+/data/
+/out/

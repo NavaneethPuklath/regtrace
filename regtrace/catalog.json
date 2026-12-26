@@ -1,0 +1,50 @@
+{
+  "document_elements": {
+    "security_program": {
+      "748.0(b)(1)": "Protect offices from robbery, burglary, larceny and embezzlement",
+      "748.0(b)(2)": "Keep member records secure and confidential",
+      "748.0(b)(3)": "Respond to unauthorized access to member information",
+      "748.0(b)(4)": "Assist in identifying persons who commit these crimes",
+      "748.0(b)(5)": "Prevent destruction of vital records",
+      "748.0(c)": "Dispose of consumer information properly"
+    },
+    "identity_theft_program": {
+      "717.90(d)(2)(i)": "Identify relevant red flags",
+      "717.90(d)(2)(ii)": "Detect red flags",
+      "717.90(d)(2)(iii)": "Respond to detected red flags",
+      "717.90(d)(2)(iv)": "Update the program periodically",
+      "717.90(e)(1)": "Board or committee approval of the initial program",
+      "717.90(e)(2)": "Board, committee or senior management oversight",
+      "717.90(e)(3)": "Staff training",
+      "717.90(e)(4)": "Service provider oversight"
+    }
+  },
+  "requirements": {
+    "CTR-REPORT": {"citation": "31 CFR 1010.311, 1010.313", "summary": "Report cash over $10,000 in one business day, adding up multiple transactions", "tests": ["CTR-01"]},
+    "CTR-TIME": {"citation": "31 CFR 1010.306(a)(1)", "summary": "File each CTR within 15 days", "tests": ["CTR-02"]},
+    "CTR-KEEP": {"citation": "31 CFR 1010.306(a)(2)", "summary": "Keep each CTR for five years", "tests": []},
+    "SAR-TIME": {"citation": "12 CFR 748.1(d)(2)(i)", "summary": "File each SAR within 30 days of detection, 60 if no suspect is known", "tests": ["SAR-01"]},
+    "EFT-FIRST": {"citation": "12 CFR 1005.11(c)(1), (c)(2)(i), (c)(3)(i)", "summary": "Decide or give provisional credit within 10 business days, 20 for new accounts", "tests": ["EFT-01"]},
+    "EFT-FINAL": {"citation": "12 CFR 1005.11(c)(2), (c)(3)(ii)", "summary": "Finish extended investigations within 45 days, 90 for some transfers", "tests": ["EFT-02"]},
+    "EFT-REPORT": {"citation": "12 CFR 1005.11(c)(1), (c)(2)(iv)", "summary": "Report results within three business days", "tests": ["EFT-03"]},
+    "EFT-CORRECT": {"citation": "12 CFR 1005.11(c)(1), (c)(2)(iii)", "summary": "Correct errors within one business day", "tests": ["EFT-04"]},
+    "CYBER-72H": {"citation": "12 CFR 748.1(c)", "summary": "Notify NCUA of a reportable cyber incident within 72 hours", "tests": ["CYB-01"]},
+    "CATASTROPHE": {"citation": "12 CFR 748.1(b)", "summary": "Notify the regional director of a catastrophic act within 5 business days", "tests": []},
+    "SEC-PROGRAM": {"citation": "12 CFR 748.0(b), (c)", "summary": "Written security program covers all required purposes", "tests": ["DOC-01"]},
+    "ID-THEFT": {"citation": "12 CFR 717.90(d)(2), (e)", "summary": "Identity theft prevention program has all required elements", "tests": ["DOC-02"]},
+    "BOARD-REPORT": {"citation": "12 CFR 748, Appendix A, III.F (guideline)", "summary": "Report to the board on information security at least annually", "tests": ["DOC-03"]}
+  },
+  "tests": {
+    "CTR-01": "Cash over $10,000 has a CTR",
+    "CTR-02": "CTRs filed within 15 days",
+    "SAR-01": "SARs filed within 30 or 60 days",
+    "EFT-01": "Claims decided or credited in the first period",
+    "EFT-02": "Extended investigations finished on time",
+    "EFT-03": "Results reported within 3 business days",
+    "EFT-04": "Errors corrected within 1 business day",
+    "CYB-01": "Cyber incidents reported to NCUA within 72 hours",
+    "DOC-01": "Security program has every required element",
+    "DOC-02": "Identity theft program has every required element",
+    "DOC-03": "Annual information security report to the board"
+  }
+}
